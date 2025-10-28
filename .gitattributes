@@ -1,0 +1,16 @@
+* text=auto
+
+# Enforce LF in sources
+*.py text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.jsx text eol=lf
+*.tsx text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+
+# PowerShell scripts stay CRLF on Windows
+*.ps1 text eol=crlf

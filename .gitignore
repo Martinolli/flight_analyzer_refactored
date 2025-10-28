@@ -1,0 +1,73 @@
+# General OS/Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+*.log
+logs/
+
+# Git
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.python-version
+.pytype/
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+
+# Node/JS
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+.yarn-cache/
+.npmrc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.parcel-cache/
+.next/
+.nuxt/
+.turbo/
+.eslintcache
+.cache/
+.vercel/
+
+# Frontend build outputs
+frontend/dist/
+frontend/build/
+frontend/coverage/
+
+# Backend artifacts
+backend/.env
+backend/.env.*
+backend/.coverage
+backend/.pytest_cache/
+backend/__pycache__/
+
+# Docker
+**/.env
+!**/.env.example
+
+# Misc
+*.local
+*.secret
+*.bak
+*.tmp
