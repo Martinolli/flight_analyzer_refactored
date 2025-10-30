@@ -91,11 +91,13 @@ This architecture separates concerns, enables independent scaling, and provides 
 ### Infrastructure
 
 **Development**:
+
 - Local Docker environment
 - Development database instances
 - Testing infrastructure
 
 **Production** (estimated monthly costs):
+
 - Compute: $200-500 (backend servers, workers)
 - Storage: $50-100 (S3, database)
 - Cache: $50-100 (Redis)
@@ -128,6 +130,7 @@ The refactoring will be considered successful when:
 We strongly recommend proceeding with the complete refactoring as outlined in this proposal. The current Streamlit-based architecture has reached its limits and cannot be optimized further without fundamental changes. The proposed solution addresses all identified issues and provides a solid foundation for future growth.
 
 The investment in refactoring will pay dividends through:
+
 - Improved user experience and satisfaction
 - Reduced operational costs (more efficient resource usage)
 - Faster feature development (modular architecture)
